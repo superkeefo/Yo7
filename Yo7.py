@@ -480,6 +480,8 @@ pref_button.pack( pady = 0, padx = (2,10) , side = 'right' )
 #Open preference window if prefs not set
 if prefs_ready is False:
     root.after(750, pref_window)
+else:
+    root.after(750, scan_pressed)
 
 
 #Running the main loop
